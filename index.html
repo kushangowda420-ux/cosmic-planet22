@@ -2698,7 +2698,7 @@
           adBusy = true;
           const res = await GamePixBridge.ad('reward');
           adBusy = false;
-          if (!res || !res.success) { showToast('Ad not available (' + ((res && res.message) || 'no ad') + '). Try Play Again.'); return; }
+          if (!res || !res.success) { showToast('Ad not available. Try Play Again.'); return; }
           if (state.mode !== 'gameover') return;
           lastTime = performance.now();
         }
